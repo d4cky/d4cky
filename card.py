@@ -6,9 +6,9 @@ from global_land_mask import globe
 HANOI, MELBOURNE = (21.03, 105.85), (-37.81, 144.96)
 CENTER = (-10, 124)
 COLS, ROWS, CHAR_W, LINE_H = 54, 27, 8.0, 16
-LEFT, TOP = 24, 40
-INFO_X = LEFT + COLS * CHAR_W + 36
-WIDTH, HEIGHT = 980, TOP + ROWS * LINE_H + 24
+LEFT, TOP = 28, 88
+INFO_X = LEFT + COLS * CHAR_W + 44
+WIDTH, HEIGHT = 1000, 608
 LAND, SEA = ".:-=+*#%@", "·"
 
 THEMES = {
@@ -82,9 +82,11 @@ INFO = [
     ("lang.code", "TypeScript, Python, SQL, JavaScript"),
     ("", "Java, C++, Bash"),
     ("lang.human", "Vietnamese, English"),
+    None,
     ("stack", "Next.js, React, Tailwind, Node.js"),
     ("", "Supabase, Postgres, Workers, D1"),
     ("", "Docker, Spark, ClickHouse, AWS"),
+    None,
     ("models", "Gemini, FLUX, Ollama, LM Studio"),
     ("", "RAG, LoRA, BiGRU, vision judges"),
     None,
@@ -109,7 +111,7 @@ def draw(theme):
     for (x, y), name, anchor, dx in (((x1, y1), "HAN", "end", -9), ((x2, y2), "MEL", "start", 9)):
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{c["hot"]}"/>')
         out.append(f'<text class="i" x="{x+dx:.1f}" y="{y+5:.1f}" text-anchor="{anchor}" font-weight="700" fill="{c["hot"]}" stroke="{c["bg"]}" stroke-width="4" paint-order="stroke">{name}</text>')
-    y = TOP + 18
+    y = 52
     for line in INFO:
         if line:
             key, value = line
@@ -121,7 +123,7 @@ def draw(theme):
                 out.append(f'<text class="i" x="{INFO_X}" y="{y}" fill="{c["dim"]}">{value}</text><rect class="b" x="{INFO_X+36}" y="{y-12}" width="8" height="15" fill="{c["text"]}"/>')
             else:
                 out.append(f'<text class="i" x="{INFO_X}" y="{y}" fill="{c["key"]}">{key}</text><text class="i" x="{INFO_X+104}" y="{y}" fill="{c["text"]}">{escape(value)}</text>')
-        y += 22 if line else 11
+        y += 26 if line else 16
     return "\n".join(out + ["</svg>"])
 
 
