@@ -6,9 +6,9 @@ from global_land_mask import globe
 HANOI, MELBOURNE = (21.03, 105.85), (-37.81, 144.96)
 CENTER = (-10, 124)
 COLS, ROWS, CHAR_W, LINE_H = 54, 27, 8.0, 16
-LEFT, TOP = 28, 88
+LEFT, TOP = 28, 101
 INFO_X = LEFT + COLS * CHAR_W + 44
-WIDTH, HEIGHT = 1000, 608
+WIDTH, HEIGHT = 1000, 634
 LAND, SEA = ".:-=+*#%@", "·"
 
 THEMES = {
@@ -80,15 +80,16 @@ INFO = [
     ("side", "AI rendering for architects, solo build"),
     None,
     ("lang.code", "TypeScript, Python, SQL, JavaScript"),
-    ("", "Java, C++, Bash"),
+    ("", "Java, C++, Prolog, Bash"),
     ("lang.human", "Vietnamese, English"),
     None,
     ("stack", "Next.js, React, Tailwind, Node.js"),
     ("", "Supabase, Postgres, Workers, D1"),
-    ("", "Docker, Spark, ClickHouse, AWS"),
+    ("", "Docker, Spark, ClickHouse, SageMaker"),
     None,
-    ("models", "Gemini, FLUX, Ollama, LM Studio"),
-    ("", "RAG, LoRA, BiGRU, vision judges"),
+    ("ai", "LangChain, CrewAI, RAG, LoRA"),
+    ("", "Gemini, FLUX, Ollama, LM Studio"),
+    ("", "BiGRU, vision judges"),
     None,
     ("prompt", "~ %"),
 ]
