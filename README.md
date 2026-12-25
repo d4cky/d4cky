@@ -1,77 +1,31 @@
-# Hi there 👋 I’m Minh Duc (Duc Uong Minh)
+# Hi, I'm Duc
 
-🎓 IT Undergrad Student | RMIT University Vietnam
-🤖 Aspiring AI/ML Engineer
-📍 Hanoi, Vietnam
+AI & Product Engineer. IT student at RMIT, in Melbourne for now, home is Hanoi.
 
----
+I like taking a messy workflow and turning it into something people actually use. Mostly healthcare, finance and design tools so far.
 
-## 🚀 About Me
+## Now
 
-I’m an IT student who learns best by building real projects and joining competitions rather than only studying theory.
-I’m still growing technically, but I take learning seriously and always push to improve my mindset, problem‑solving, and teamwork skills.
+- **Richie, Your Money Mate.** Digital product lead. A finance education startup, from Figma to release.
+- **NUTRI-PAX.** AI workflows for the marketing, design and medical teams.
+- **RMIT Activator.** Resident, just getting started.
 
-* 🧠 Strong interest in **Artificial Intelligence & Machine Learning**
-* 🎯 Currently exploring **Reinforcement Learning**
-* 🔬 Involved in **AI Ethics research** on how long‑term AI usage affects IT students learning programming
-* 🌏 Preparing for international study & global tech environment
+## Projects
 
----
+| | |
+|---|---|
+| [**Cerion**](https://github.com/d4cky/cerion) | AI rendering for architects. Sketch in, client-ready render out, every version kept. Next.js, Supabase, Gemini. |
+| [**User Behavior Prediction**](https://github.com/d4cky/DF26---NVD) | Dataflow 2026 semi-final. Predicting six user attributes from action sequences. TensorFlow. |
+| [**BamBuddy**](https://github.com/d4cky/BamBuddy) | Local guides for travellers in Vietnam. RMIT team project. Node.js, Express, EJS. |
 
-## 🛠️ Skills & Tools
+## Before
 
-**Languages**
-Python • C/C++ • JavaScript • Java
+AI engineer intern at FPT Software, Global Healthcare Center: clinical RAG, FHIR, CDS Hooks, local models.
 
-**Technical Interests**
-Machine Learning • AI Systems • Data Analysis • Time‑Series • Applied AI
+## Tools
 
-**Tools & Platforms**
-Git & GitHub • Linux • Jupyter • VS Code • Cloud Basics
+Python, TypeScript, Next.js, React, Node.js, PostgreSQL, Supabase, Cloudflare Workers, TensorFlow, Spark, ClickHouse, AWS, Figma
 
----
+## Say hi
 
-## 🌱 Currently Learning
-
-* Reinforcement Learning fundamentals
-* Practical ML workflows
-* Writing production‑ready code
-* Thinking in systems & product mindset
-
----
-
-## 🤝 Let’s Connect
-
-* 💼 LinkedIn: [https://www.linkedin.com/in/uminhduc/](https://www.linkedin.com/in/uminhduc/)
-* 📫 Email: [uongduc3@gmail.com](mailto:uongduc3@gmail.com)
-
----
-
-## 🧠 ML / AI Focus
-
-* **Core:** Machine Learning, Data Analysis, AI Applications
-* **Learning Path:** Hands-on projects, hackathons, real-world problem solving
-* **Current Interest:** Reinforcement Learning, Applied AI Systems
-
-## ⚙️ ML Frameworks & Tools
-
-* **Languages:** Python, C++, JavaScript
-* **ML / AI Frameworks:**
-
-  * PyTorch (Research, experimentation)
-  * TensorFlow / Keras (Neural networks studies)
-  * scikit-learn (Classification, Regression, Traditional ML)
-  * XGBoost (Tree-based models, tabular data, boosting)
-* **MLOps / Platform:**
-
-  * AWS SageMaker (Training, deployment, ML pipelines)
-* **Automation / Workflow:**
-
-  * n8n (Workflow automation, AI pipeline orchestration)
-* **Data & Analysis:**
-
-  * NumPy, Pandas, Matplotlib, Seaborn
-* **Workflow & Dev Tools:**
-
-  * Jupyter Notebook, Google Colab
-  * Git & GitHub for version control
+[LinkedIn](https://www.linkedin.com/in/uminhduc/) · [X](https://x.com/u_m1nhduc) · [uongduc3@gmail.com](mailto:uongduc3@gmail.com)
