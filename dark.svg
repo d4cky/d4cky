@@ -113,18 +113,23 @@
 <text class="i" x="168.2" y="151.4" text-anchor="end" font-weight="700" fill="#ff7b72" stroke="#0d1117" stroke-width="4" paint-order="stroke">HAN</text>
 <circle cx="301.0" cy="358.7" r="4" fill="#ff7b72"/>
 <text class="i" x="310.0" y="363.7" text-anchor="start" font-weight="700" fill="#ff7b72" stroke="#0d1117" stroke-width="4" paint-order="stroke">MEL</text>
-<text class="i" x="492.0" y="74" font-weight="700" fill="#ff7b72">duc@melbourne</text>
-<line x1="492.0" x2="952" y1="84" y2="84" stroke="#30363d"/>
-<text class="i" x="492.0" y="110" fill="#ffa657">os</text><text class="i" x="596.0" y="110" fill="#c9d1d9">RMIT, Bachelor of IT (AI)</text>
-<text class="i" x="492.0" y="136" fill="#ffa657">host</text><text class="i" x="596.0" y="136" fill="#c9d1d9">Hanoi, running 7,710 km from home</text>
-<text class="i" x="492.0" y="162" fill="#ffa657">shell</text><text class="i" x="596.0" y="162" fill="#c9d1d9">AI &amp; product engineer</text>
-<text class="i" x="492.0" y="202" fill="#ffa657">now</text><text class="i" x="596.0" y="202" fill="#c9d1d9">Richie, finance education</text>
-<text class="i" x="492.0" y="228" fill="#ffa657"></text><text class="i" x="596.0" y="228" fill="#c9d1d9">NUTRI-PAX, LLM workflows</text>
-<text class="i" x="492.0" y="254" fill="#ffa657">before</text><text class="i" x="596.0" y="254" fill="#c9d1d9">FPT Software, clinical RAG on FHIR</text>
-<text class="i" x="492.0" y="280" fill="#ffa657">side</text><text class="i" x="596.0" y="280" fill="#c9d1d9">Cerion, sketch in, render out</text>
-<text class="i" x="492.0" y="320" fill="#ffa657">lang.code</text><text class="i" x="596.0" y="320" fill="#c9d1d9">TypeScript, Python, SQL</text>
-<text class="i" x="492.0" y="346" fill="#ffa657">lang.human</text><text class="i" x="596.0" y="346" fill="#c9d1d9">Vietnamese, English</text>
-<text class="i" x="492.0" y="372" fill="#ffa657">stack</text><text class="i" x="596.0" y="372" fill="#c9d1d9">Next.js, Postgres, Workers, ClickHouse</text>
-<text class="i" x="492.0" y="398" fill="#ffa657">models</text><text class="i" x="596.0" y="398" fill="#c9d1d9">RAG, LoRA, local for private data</text>
-<text class="i" x="492.0" y="438" fill="#6e7681">~ %</text><rect class="b" x="528.0" y="426" width="8" height="15" fill="#c9d1d9"/>
+<text class="i" x="492.0" y="58" font-weight="700" fill="#ff7b72">duc@melbourne</text>
+<line x1="492.0" x2="952" y1="68" y2="68" stroke="#30363d"/>
+<text class="i" x="492.0" y="90" fill="#ffa657">os</text><text class="i" x="596.0" y="90" fill="#c9d1d9">RMIT, Bachelor of IT (AI)</text>
+<text class="i" x="492.0" y="112" fill="#ffa657">host</text><text class="i" x="596.0" y="112" fill="#c9d1d9">Hanoi, running 7,710 km from home</text>
+<text class="i" x="492.0" y="134" fill="#ffa657">shell</text><text class="i" x="596.0" y="134" fill="#c9d1d9">AI &amp; product engineer</text>
+<text class="i" x="492.0" y="167" fill="#ffa657">now</text><text class="i" x="596.0" y="167" fill="#c9d1d9">fintech x edtech startup, product lead</text>
+<text class="i" x="492.0" y="189" fill="#ffa657"></text><text class="i" x="596.0" y="189" fill="#c9d1d9">women&#x27;s health, LLM ops across teams</text>
+<text class="i" x="492.0" y="211" fill="#ffa657">before</text><text class="i" x="596.0" y="211" fill="#c9d1d9">FPT Software, clinical RAG on FHIR</text>
+<text class="i" x="492.0" y="233" fill="#ffa657"></text><text class="i" x="596.0" y="233" fill="#c9d1d9">US health-tech startup, sepsis alerts</text>
+<text class="i" x="492.0" y="255" fill="#ffa657">side</text><text class="i" x="596.0" y="255" fill="#c9d1d9">AI rendering for architects, solo build</text>
+<text class="i" x="492.0" y="288" fill="#ffa657">lang.code</text><text class="i" x="596.0" y="288" fill="#c9d1d9">TypeScript, Python, SQL, JavaScript</text>
+<text class="i" x="492.0" y="310" fill="#ffa657"></text><text class="i" x="596.0" y="310" fill="#c9d1d9">Java, C++, Bash</text>
+<text class="i" x="492.0" y="332" fill="#ffa657">lang.human</text><text class="i" x="596.0" y="332" fill="#c9d1d9">Vietnamese, English</text>
+<text class="i" x="492.0" y="354" fill="#ffa657">stack</text><text class="i" x="596.0" y="354" fill="#c9d1d9">Next.js, React, Tailwind, Node.js</text>
+<text class="i" x="492.0" y="376" fill="#ffa657"></text><text class="i" x="596.0" y="376" fill="#c9d1d9">Supabase, Postgres, Workers, D1</text>
+<text class="i" x="492.0" y="398" fill="#ffa657"></text><text class="i" x="596.0" y="398" fill="#c9d1d9">Docker, Spark, ClickHouse, AWS</text>
+<text class="i" x="492.0" y="420" fill="#ffa657">models</text><text class="i" x="596.0" y="420" fill="#c9d1d9">Gemini, FLUX, Ollama, LM Studio</text>
+<text class="i" x="492.0" y="442" fill="#ffa657"></text><text class="i" x="596.0" y="442" fill="#c9d1d9">RAG, LoRA, BiGRU, vision judges</text>
+<text class="i" x="492.0" y="475" fill="#6e7681">~ %</text><rect class="b" x="528.0" y="463" width="8" height="15" fill="#c9d1d9"/>
 </svg>

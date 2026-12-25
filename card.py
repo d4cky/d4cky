@@ -73,15 +73,20 @@ INFO = [
     ("host", f"Hanoi, running {round(distance_km(HANOI, MELBOURNE), -1):,.0f} km from home"),
     ("shell", "AI & product engineer"),
     None,
-    ("now", "Richie, finance education"),
-    ("", "NUTRI-PAX, LLM workflows"),
+    ("now", "fintech x edtech startup, product lead"),
+    ("", "women's health, LLM ops across teams"),
     ("before", "FPT Software, clinical RAG on FHIR"),
-    ("side", "Cerion, sketch in, render out"),
+    ("", "US health-tech startup, sepsis alerts"),
+    ("side", "AI rendering for architects, solo build"),
     None,
-    ("lang.code", "TypeScript, Python, SQL"),
+    ("lang.code", "TypeScript, Python, SQL, JavaScript"),
+    ("", "Java, C++, Bash"),
     ("lang.human", "Vietnamese, English"),
-    ("stack", "Next.js, Postgres, Workers, ClickHouse"),
-    ("models", "RAG, LoRA, local for private data"),
+    ("stack", "Next.js, React, Tailwind, Node.js"),
+    ("", "Supabase, Postgres, Workers, D1"),
+    ("", "Docker, Spark, ClickHouse, AWS"),
+    ("models", "Gemini, FLUX, Ollama, LM Studio"),
+    ("", "RAG, LoRA, BiGRU, vision judges"),
     None,
     ("prompt", "~ %"),
 ]
@@ -104,7 +109,7 @@ def draw(theme):
     for (x, y), name, anchor, dx in (((x1, y1), "HAN", "end", -9), ((x2, y2), "MEL", "start", 9)):
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{c["hot"]}"/>')
         out.append(f'<text class="i" x="{x+dx:.1f}" y="{y+5:.1f}" text-anchor="{anchor}" font-weight="700" fill="{c["hot"]}" stroke="{c["bg"]}" stroke-width="4" paint-order="stroke">{name}</text>')
-    y = TOP + 34
+    y = TOP + 18
     for line in INFO:
         if line:
             key, value = line
@@ -116,7 +121,7 @@ def draw(theme):
                 out.append(f'<text class="i" x="{INFO_X}" y="{y}" fill="{c["dim"]}">{value}</text><rect class="b" x="{INFO_X+36}" y="{y-12}" width="8" height="15" fill="{c["text"]}"/>')
             else:
                 out.append(f'<text class="i" x="{INFO_X}" y="{y}" fill="{c["key"]}">{key}</text><text class="i" x="{INFO_X+104}" y="{y}" fill="{c["text"]}">{escape(value)}</text>')
-        y += 26 if line else 14
+        y += 22 if line else 11
     return "\n".join(out + ["</svg>"])
 
 
