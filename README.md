@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/d4cky/d4cky/main/dark.svg">
-  <img alt="duc@melbourne. AI and product engineer. Hanoi to Melbourne. Finance education, women's health and AI rendering for architects." src="https://raw.githubusercontent.com/d4cky/d4cky/main/light.svg">
+  <img alt="duc@melbourne. Studying AI at RMIT, from Hanoi. Finding out how LLMs get fooled, and enjoying life." src="https://raw.githubusercontent.com/d4cky/d4cky/main/light.svg">
 </picture>
 
 <p align="center">

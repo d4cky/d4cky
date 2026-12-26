@@ -5,10 +5,12 @@ from global_land_mask import globe
 
 HANOI, MELBOURNE = (21.03, 105.85), (-37.81, 144.96)
 CENTER = (-10, 124)
-COLS, ROWS, CHAR_W, LINE_H = 54, 27, 8.0, 16
-LEFT, TOP = 28, 101
-INFO_X = LEFT + COLS * CHAR_W + 44
-WIDTH, HEIGHT = 1000, 634
+COLS, ROWS, CHAR_W, LINE_H = 84, 42, 5.4, 10.8
+LEFT, TOP = 24, 60
+INFO_X = LEFT + COLS * CHAR_W + 30
+WIDTH, HEIGHT = 1000, 572
+# paracels and spratlys: real islands, just too small for the grid to catch
+SMALL_ISLANDS = [(16.5, 112.0), (10.0, 114.0)]
 LAND, SEA = ".:-=+*#%@", "·"
 
 THEMES = {
@@ -43,8 +45,14 @@ def land_share(x, y):
     return sum(bool(globe.is_land(*unproject(*p)[:2])) for p in points) / max(1, len(points))
 
 
+def cell_of(point):
+    x, y = project(*point)
+    return int((1 - y) / 2 * ROWS), int((x + 1) / 2 * COLS)
+
+
 def globe_rows():
     land_rows, sea_rows = [], []
+    small_islands = [cell_of(point) for point in SMALL_ISLANDS]
     for r in range(ROWS):
         land = sea = ""
         for c in range(COLS):
@@ -54,7 +62,7 @@ def globe_rows():
                 continue
             lat, lon, z = unproject(x, y)
             light = max(0, min(1, .25 + .55 * z - .35 * x + .3 * y))
-            is_land = land_share(x, y) >= .4
+            is_land = land_share(x, y) >= .4 or (r, c) in small_islands
             land += LAND[int(light * (len(LAND) - 1))] if is_land else " "
             sea += " " if is_land else SEA
         land_rows.append(land)
@@ -69,27 +77,25 @@ def to_px(point):
 
 INFO = [
     ("title", "duc@melbourne"),
-    ("os", "RMIT, Bachelor of IT (AI)"),
+    ("os", "RMIT, studying AI"),
     ("host", f"Hanoi, running {round(distance_km(HANOI, MELBOURNE), -1):,.0f} km from home"),
-    ("shell", "AI & product engineer"),
     None,
-    ("now", "fintech x edtech startup, product lead"),
-    ("", "women's health, LLM ops across teams"),
-    ("before", "FPT Software, clinical RAG on FHIR"),
-    ("", "US health-tech startup, sepsis alerts"),
-    ("side", "AI rendering for architects, solo build"),
+    ("now", "finding out how LLMs get fooled,"),
+    ("", "and enjoying life"),
     None,
-    ("lang.code", "TypeScript, Python, SQL, JavaScript"),
-    ("", "Java, C++, Prolog, Bash"),
-    ("lang.human", "Vietnamese, English"),
+    ("into", "old gadgets, health data,"),
+    ("", "AI, philosophy"),
     None,
-    ("stack", "Next.js, React, Tailwind, Node.js"),
-    ("", "Supabase, Postgres, Workers, D1"),
-    ("", "Docker, Spark, ClickHouse, SageMaker"),
+    ("offline", "too many cafes, Nguyễn Nhật Ánh,"),
+    ("", "books that feel like my own memories"),
     None,
-    ("ai", "LangChain, CrewAI, RAG, LoRA"),
-    ("", "Gemini, FLUX, Ollama, LM Studio"),
-    ("", "BiGRU, vision judges"),
+    ("lang.human", "Vietnamese, English, Italian (learning)"),
+    ("lang.code", "Python, TypeScript, SQL, Java, C++"),
+    None,
+    ("ai", "MLX, LangChain, CrewAI, Ollama, SageMaker"),
+    ("web", "Next.js, React, Node.js, Tailwind"),
+    ("data", "Postgres, Supabase, Spark, ClickHouse"),
+    ("ship", "Docker, Cloudflare Workers, Vercel"),
     None,
     ("prompt", "~ %"),
 ]
@@ -97,22 +103,22 @@ INFO = [
 
 def draw(theme):
     c = THEMES[theme]
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}" role="img" aria-label="Duc, AI and product engineer, Hanoi to Melbourne">',
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}" role="img" aria-label="Duc, studying AI, Hanoi to Melbourne">',
            '<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;white-space:pre}'
-           '.g{font-size:13px}.i{font-size:14.5px}.b{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>',
+           '.g{font-size:9px}.i{font-size:14.5px}.b{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>',
            f'<rect x=".5" y=".5" width="{WIDTH-1}" height="{HEIGHT-1}" rx="10" fill="{c["bg"]}" stroke="{c["border"]}"/>']
     for rows, color in zip(globe_rows(), (c["land"], c["sea"])):
         for r, row in enumerate(rows):
             for start, run in runs(row):
-                out.append(f'<text class="g" x="{LEFT + start*CHAR_W:.1f}" y="{TOP + r*LINE_H + 12}" fill="{color}" textLength="{len(run)*CHAR_W:.1f}" xml:space="preserve">{escape(run)}</text>')
+                out.append(f'<text class="g" x="{LEFT + start*CHAR_W:.1f}" y="{TOP + r*LINE_H + 8.5:.1f}" fill="{color}" textLength="{len(run)*CHAR_W:.1f}" xml:space="preserve">{escape(run)}</text>')
     (x1, y1), (x2, y2) = to_px(HANOI), to_px(MELBOURNE)
-    path = f"M{x1:.1f} {y1:.1f} Q{(x1+x2)/2+70:.1f} {(y1+y2)/2-50:.1f} {x2:.1f} {y2:.1f}"
+    path = f"M{x1:.1f} {y1:.1f} Q{(x1+x2)/2+120:.1f} {(y1+y2)/2-80:.1f} {x2:.1f} {y2:.1f}"
     out.append(f'<path d="{path}" fill="none" stroke="{c["hot"]}" stroke-width="1.6" stroke-dasharray="4 5"/>')
     out.append(f'<circle r="4" fill="{c["hot"]}"><animateMotion dur="6s" repeatCount="indefinite" path="{path}"/></circle>')
     for (x, y), name, anchor, dx in (((x1, y1), "HAN", "end", -9), ((x2, y2), "MEL", "start", 9)):
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{c["hot"]}"/>')
         out.append(f'<text class="i" x="{x+dx:.1f}" y="{y+5:.1f}" text-anchor="{anchor}" font-weight="700" fill="{c["hot"]}" stroke="{c["bg"]}" stroke-width="4" paint-order="stroke">{name}</text>')
-    y = 52
+    y = 48
     for line in INFO:
         if line:
             key, value = line
